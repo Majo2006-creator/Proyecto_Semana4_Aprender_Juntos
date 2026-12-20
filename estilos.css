@@ -1,0 +1,221 @@
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #333;
+    background-color: #fff;
+    line-height: 1.7;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+.navbar-custom {
+    background-color: #14213d;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: #fff !important;
+    margin-left: 15px;
+    transition: color .3s;
+}
+
+.nav-link:hover {
+    color: #fca311 !important;
+}
+
+/* INICIO */
+.hero {
+    background: linear-gradient(135deg, #14213d, #315b8a);
+    color: #fff;
+    padding: 150px 0 90px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.hero img {
+    max-height: 390px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* TÍTULOS */
+.titulo-seccion {
+    color: #14213d;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.titulo-seccion::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 4px;
+    background-color: #fca311;
+    margin: 12px auto;
+    border-radius: 5px;
+}
+
+/* SERVICIOS */
+.servicios {
+    background-color: #f1f5f9;
+}
+
+.tarjeta {
+    border: 0;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform .3s, box-shadow .3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, .15) !important;
+}
+
+.tarjeta img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-title {
+    color: #14213d;
+    font-weight: 700;
+}
+
+/* BOTONES */
+.btn-primary {
+    background-color: #315b8a;
+    border-color: #315b8a;
+}
+
+.btn-primary:hover {
+    background-color: #14213d;
+    border-color: #14213d;
+}
+
+.btn-warning {
+    font-weight: 700;
+}
+
+/* VIDEO */
+.video-container {
+    max-width: 850px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* MENSAJE INCLUSIVO */
+.mensaje-inclusivo {
+    background-color: #fca311;
+    color: #14213d;
+}
+
+.mensaje-inclusivo h3 {
+    font-weight: 700;
+}
+
+/* FORMULARIO */
+.formulario {
+    background-color: #f8fafc;
+}
+
+.form-control {
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.form-control:focus {
+    border-color: #315b8a;
+    box-shadow: 0 0 5px rgba(49, 91, 138, .3);
+}
+
+/* PIE DE PÁGINA */
+.footer {
+    background-color: #14213d;
+}
+
+.footer h5 {
+    color: #fca311;
+    font-weight: 700;
+}
+
+/* DISEÑO RESPONSIVO PARA TABLET Y CELULAR */
+@media screen and (max-width: 768px) {
+    .hero {
+        padding: 120px 15px 60px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero img {
+        margin-top: 25px;
+    }
+
+    .navbar-brand {
+        font-size: 19px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px;
+    }
+
+    .tarjeta img {
+        height: 200px;
+    }
+
+    .video-container {
+        width: 100%;
+    }
+}
+
+/* DISEÑO PARA CELULARES PEQUEÑOS */
+@media screen and (max-width: 480px) {
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .hero .btn {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .titulo-seccion {
+        font-size: 25px;
+    }
+
+    .formulario {
+        padding: 20px !important;
+    }
+}
